@@ -1,38 +1,38 @@
 This challenge task is linked to applicants for the following position: [Junior Data Analyst](https://markdalefinancialmanagement.com/junior-data-analyst/).
 
-**Objective:** This task aims to test your proficiency with Excel, PowerBI, Power Query Editor, Excel Macros, and your skills in writing DAX Expressions / Measures. Consider how an investor may want to view their investment portfolio with various tables and charts showing current value, cashflow, expenses, and returns over time.
+**Objective:** This task aims to test your proficiency working with Excel Macros, Power Query Editor, and PowerBI. As you complete the task, consider whether the data you are displaying might be useful to an investor wishing to analyze their portfolio.
 
 **Time:** We anticipate these tasks taking no more than a couple of hours.
 
-**Tasks:** You can choose to complete either Task #1, Task #2, or both.
+**Tasks:** Enclosed, you'll see a list of objectives to successfully complete the task.
 
-## Challenge Task #1: Data Manipulation and Visualization
+## Challenge Task: Data Transformation and Visualization
 
 ### **1.	Excel Data Transformation:**
 
-•	**File:** Use the provided Excel file named "Challenge Task 1 Data."
+•	**File:** Use the provided Excel file named "Challenge Task Data".
 
-•	**Target:** Re-work the tab labelled "Data Entry" so that users can update account values by writing new rows to various tabs by a specific date, reflecting the cashflow for that period.
+•	**Target:** Create a fillable form or table with button within the tab labelled "Data Entry" so that users can update account values by writing new rows to various tabs for each investment by a specific date, reflecting the cashflow for that period.
 
 •	**Macro:** Implement a Macro to assist in the above task. Hint, create a button that will write new rows of data, etc.
 
 •	**Data Integrity:** Account for null values and empty cells when writing new rows of data. Design the sheet to handle these gracefully.
 
-•	**Flexibility:** Re-design the spreadsheet as necessary to make it functional per your vision. Feel free to provide your input on how this data may be collected going forward.
+•	**Flexibility:** Re-design the spreadsheet as necessary to make it functional per your vision. Feel free to provide your input on how this data may be collected going forward. Do you have suggestions on how to better organize the data to make it easier to visualize once its in PowerBI?
 
-•	**Finance Skills:** Use the benchmark data found alongside the Canadian Stocks data to compare the returns of the Canadian stocks to their benchmark. Hint IRR.
+•	**Finance Skills:** Use the benchmark data to compare the returns of the Canadian stocks & US Stocks to their respective benchmarks to their hints: IRR? Graph? Table?
 
 ### **2.	PowerBI Visualization:**
 
 •	**Data Cleaning:** Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
 
-•	**Visualization:** Design tables, pie charts, graphs, etc., in PowerBI to represent the data.
+•	**Visualization:** Display a Pie Chart showing the most recent value of each investment.
 
-•	**Note:** Most applicants represent the SUM of all values. But what is more insightful to only display the most recent values of each account in a pie chart of current asset allocation or a table summarizing the current value of investments.
+•	**Visualization:** Display a Table showing the most recent value of each investment including a total of the most recent value of all investments. The table should have the following columns: Investment Name, Value, % of Total Portfolio. The table should have the following Rows: A Row showing Column Labels, a Row for Each Investment, and a Row for Totals.
 
 ### **3.	Submission:**
 
-•	Share your updated Excel file, a PowerBI link, and/or a PDF report generated from PowerBI with James by your Chosen deadline.
+•	Share your updated Excel file, a PowerBI link, and/or a PDF report generated from PowerBI with James by your chosen deadline.
 
 ### FAQs:
 
