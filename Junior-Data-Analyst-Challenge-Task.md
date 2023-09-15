@@ -20,15 +20,15 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	**Flexibility:** Re-design the spreadsheet as necessary to make it functional per your vision. Feel free to provide your input on how this data may be collected going forward. Do you have suggestions on how to better organize the data to make it easier to visualize once its in PowerBI?
 
-•	**Finance Skills:** Use the benchmark data to compare the returns of the Canadian stocks & US Stocks to their respective benchmarks to their hints: IRR? Graph? Table?
-
 ### **2.	PowerBI Visualization:**
 
-•	**Data Cleaning:** Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
-
-•	**Visualization:** Display a Pie Chart showing the most recent value of each investment.
+•	**Data Transformation:** Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
 
 •	**Visualization:** Display a Table showing the most recent value of each investment including a total of the most recent value of all investments. The table should have the following columns: Investment Name, Value, % of Total Portfolio. The table should have the following Rows: A Row showing Column Labels, a Row for Each Investment, and a Row for Totals.
+
+•	**Visualization:** Display a Pie Chart showing the most recent value of each investment. Label the pie chart with the name of each investment and their respective % values.
+
+•	**Finance Skills:** Use the benchmark data to compare the returns of the Canadian stocks & US Stocks to their respective benchmarks to their hints: IRR? Rate of Return Graph? Rate of Return Table?
 
 ### **3.	Submission:**
 
