@@ -1,1 +1,1 @@
-Provide an introduction with links to other relevant wiki pages based on our workplan
+Provide an introduction with relevant links based on our workplan. to help new collaborators acclimate.
