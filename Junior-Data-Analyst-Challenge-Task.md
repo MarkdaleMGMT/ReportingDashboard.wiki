@@ -28,7 +28,7 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	**Visualization:** Display a Pie Chart showing the most recent value of each investment. Label the pie chart with the name of each investment, the %, and the $ value.
 
-•	**Finance Skills:** Use the benchmark data to compare the returns of the Canadian stocks & US Stocks to their respective benchmarks to their hints: IRR? Rate of Return Graph? Rate of Return Table?
+•	**Finance Skills:** If benchmark data is available, use the benchmark data to compare the returns of the Canadian stocks & US Stocks to their respective benchmarks. Hints: IRR? Rate of Return Graph? Rate of Return Table? Scrape benchmark data using Python?
 
 ### **3.	Submission:**
 
