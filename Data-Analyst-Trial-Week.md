@@ -12,13 +12,21 @@ This document serves as a guide for the Junior Data Analyst first week trial per
 
 ### **1.	PowerBI Visualization:**
 
-•	**Data Transformation:** Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
+•	**Data Transformation:** Use the Power Query Editor in PowerBI to tidy up the data so it can be used in a consistent way within PowerBI.
 
-•	**Data Transformation:** US dollar stocks are recorded in US dollars and an exchange rate is provided. Ensure when the data is visualized using PowerBI that the Canadian dollar equivalent value is displayed.
+•	**Data Transformation:** US dollar stocks are recorded in US dollars and an exchange rate is provided. Ensure when the data is visualized using PowerBI so that the Canadian dollar equivalent value is displayed. We need to compare "apples to apples".
 
-•	**Visualization:** Display a Table showing the most recent value of each investment including a total of the most recent value of all investments. The table should have the following columns: Investment Name, Value, % of Total Portfolio. The table should have the following Rows: A Row showing Column Labels, a Row for Each Investment, and a Row for Totals.
+•	**Visualization Table 1:** Display a Table showing the most recent value of each investment including a total of the most recent value of all investments. The table should have the following columns: Investment Name, Value, % of Total Portfolio. The table should have the following Rows: A Row showing Column Labels, a Row for Each Investment, and a Row for Totals.
 
-•	**Visualization:** Display a Pie Chart showing the most recent value of each investment. Label the pie chart with the name of each investment, the %, and the $ value.
+•	**Visualization Chart 1:** Display a Pie Chart showing the most recent value of each investment. Label the pie chart with the name of each investment, the %, and the $ value.
+
+•	**Visualization Table 2:** Display a Table showing the % return for each investment quarter over quarter, and year over year. To calculate the % returns, please use the XIRR function. To do this, you'll need to account for the beginning value for the period being studied, cashflow, and ending value for the period being studied.
+
+•	**Visualization Table 3:** Display a Table showing the $ return for each investment quarter over quarter, and year over year. To calculate the $ returns, you'll need to consider the cashflow within the period being studied.
+
+•	**Visualization Chart 2:** Display a Staked Bar Chart showing the asset allocation between the investments over time.
+
+•	**Visualization Chart 3:** Display a Staked Mountain Chart showing the asset allocation between the investments over time.
 
 •	**Finance Skills:** Where and how can we obtain benchmark date? We use index ETFs for portfolio benchmarks and we also need to include distributions from these ETFs to calculate total returns. Scrape benchmark data using Python? Provide James with recommendations.
 
