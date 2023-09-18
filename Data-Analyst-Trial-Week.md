@@ -8,19 +8,9 @@ This document serves as a guide for the Junior Data Analyst first week trial per
 
 ## Challenge Task: Data Transformation and Visualization
 
-### **1.	Excel Data Transformation:**
-
 •	**File:** Use the provided Excel file named "Challenge Task Data".
 
-•	**Target:** Create a fillable form or table with button within the tab labelled "Data Entry" so that users can update account values by writing new rows to various tabs for each investment by a specific date, reflecting the cashflow for that period.
-
-•	**Macro:** Implement a Macro to assist in the above task. Hint, create a button that will write new rows of data, etc.
-
-•	**Data Integrity:** Account for null values and empty cells when writing new rows of data. Design the sheet to handle these gracefully.
-
-•	**Flexibility:** Re-design the spreadsheet as necessary to make it functional per your vision. Feel free to provide your input on how this data may be collected going forward. Do you have suggestions on how to better organize the data to make it easier to visualize once its in PowerBI?
-
-### **2.	PowerBI Visualization:**
+### **1.	PowerBI Visualization:**
 
 •	**Data Transformation:** Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
 
@@ -34,16 +24,18 @@ This document serves as a guide for the Junior Data Analyst first week trial per
 
 •	**Sample Report:** [Click Here to view a sample quarterly report that we are trying to replicate using PowerBI](https://markdalefinancialmanagement.com/wp-content/uploads/2023/09/Sample-Quarterly-Report-Template.docx).
 
-### **3.	Submission:**
+### **2.	Submission & Communication:**
 
-•	Share your updated Excel file, a PowerBI link, and/or a PDF report generated from PowerBI with James by your chosen deadline.
+•	Share a PowerBI file with James by the end of your trial week. Also, communicate throughout the week with updates via e-mail when you reach milestones and/or have questions. For example, once you've created one of the tables or graphs outlined above, communicate this fact to James so he can review your work and provide feedback.
 
 ### FAQs:
 
-* **Missing Information?** If any information seems absent or ambiguous, use your discretion and make educated assumptions. Creativity is encouraged.
+* **Missing Information?** If any information or instructions seems absent or ambiguous, first use your discretion and make educated assumptions. Then, get in touch with James to confirm the details and receive guidance.
 
 * **Clarifications:** If any part of the instructions seems unclear, don't hesitate to reach out for clarification. We appreciate feedback that helps improve the clarity of our processes.
 
-* **Evaluation:** Your submission will be evaluated based on how well you can follow the instructions provided, how your output demonstrates creativity, and how well potential users could use the data illustrated.
+* **Evaluation:** Your trial week will be evaluated based on how well you complete the assigned tasks, but also on how well you communicate your results and reach out when you have questions. Frequent communications is encouraged.
 
-* **Feedback:** Feel free to provide your feedback about these challenge tasks, how could we improve this process in the future?
+* **Hours:** Feel free to complete this project at whatever times are most convenient for you. This means, you can work on the assigned tasks during off hours or between another part-time job or coursework. Simply provide James with some notice of when you'll be working so he can be available to answer questions and provide guidance when required.
+
+* **Time:** The work assigned for your trial week should take no more than 20 hours. Please keep track of the number of hours you work, and what that time was spend doing. Then, by the end of the trail week, a re-cap call will be scheduled to review your work and the time you used. The rate paid per hour will be agreed upon prior to the beginning of the week.
