@@ -6,13 +6,13 @@ This document serves as a guide for the Junior Data Analyst first week trial per
 
 **Tasks:** Enclosed, you'll see a list of objectives to successfully complete the trail week.
 
-## Challenge Task: Data Transformation and Visualization
+## Tasks: Data Transformation and Visualization
 
 •	**File:** Use the provided Excel file named "Challenge Task Data".
 
 ### **1.	PowerBI Visualization:**
 
-•	**Data Transformation:** Use the Power Query Editor in PowerBI to tidy up the data so it can be used in a consistent way within PowerBI.
+•	**Data Transformation:** Use the Power Query Editor within PowerBI to format the data provided so it can be used to produce the tables & graphs outlined below.
 
 •	**Data Transformation:** US dollar stocks are recorded in US dollars and an exchange rate is provided. Ensure when the data is visualized using PowerBI so that the Canadian dollar equivalent value is displayed. We need to compare "apples to apples".
 
