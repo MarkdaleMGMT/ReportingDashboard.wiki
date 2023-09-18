@@ -26,7 +26,7 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	**Visualization:** Display a Table showing the most recent value of each investment including a total of the most recent value of all investments. The table should have the following columns: Investment Name, Value, % of Total Portfolio. The table should have the following Rows: A Row showing Column Labels, a Row for Each Investment, and a Row for Totals.
 
-•	**Visualization:** Display a Pie Chart showing the most recent value of each investment. Label the pie chart with the name of each investment and their respective % values.
+•	**Visualization:** Display a Pie Chart showing the most recent value of each investment. Label the pie chart with the name of each investment, the %, and the $ value.
 
 •	**Finance Skills:** Use the benchmark data to compare the returns of the Canadian stocks & US Stocks to their respective benchmarks to their hints: IRR? Rate of Return Graph? Rate of Return Table?
 
