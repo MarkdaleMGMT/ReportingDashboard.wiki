@@ -24,6 +24,8 @@ This challenge task is linked to applicants for the following position: [Junior 
 
 •	**Data Transformation:** Use the Power Query Editor in PowerBI to tidy up the data. Show how you did this (screenshot or description).
 
+•	**Data Transformation:** US dollar stocks are recorded in US dollars and an exchange rate is provided. Ensure when the data is visualized using PowerBI that the Canadian dollar equivalent value is displayed.
+
 •	**Visualization:** Display a Table showing the most recent value of each investment including a total of the most recent value of all investments. The table should have the following columns: Investment Name, Value, % of Total Portfolio. The table should have the following Rows: A Row showing Column Labels, a Row for Each Investment, and a Row for Totals.
 
 •	**Visualization:** Display a Pie Chart showing the most recent value of each investment. Label the pie chart with the name of each investment, the %, and the $ value.
