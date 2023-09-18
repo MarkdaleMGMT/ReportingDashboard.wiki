@@ -4,7 +4,7 @@ This document serves as a guide for the Junior Data Analyst first week trial per
 
 **Time:** We anticipate the work outlined herein to take less than 20 hours.
 
-**Tasks:** Enclosed, you'll see a list of objectives to successfully complete the task.
+**Tasks:** Enclosed, you'll see a list of objectives to successfully complete the trail week.
 
 ## Challenge Task: Data Transformation and Visualization
 
