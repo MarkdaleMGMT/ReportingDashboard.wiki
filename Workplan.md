@@ -7,6 +7,7 @@ Goals:
 3. Streamline the report generation process. Increase the accuracy and integrity of data (by
 minimizing manual data entry and formatting).
 Current Data Sources:
+
 ● Xero, Quickbooks (csv, pdf, api) - Accounting records, including income statements and balance
 sheets
 ● Bank and brokerage statements (csv, pdf)
