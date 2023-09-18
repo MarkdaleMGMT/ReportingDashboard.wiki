@@ -30,7 +30,7 @@ This document serves as a guide for the Junior Data Analyst first week trial per
 
 •	**Visualization:** Display a Pie Chart showing the most recent value of each investment. Label the pie chart with the name of each investment, the %, and the $ value.
 
-•	**Finance Skills:** If benchmark data is available, use the benchmark data to compare the returns of the Canadian stocks & US Stocks to their respective benchmarks. Hints: IRR? Rate of Return Graph? Rate of Return Table? Scrape benchmark data using Python?
+•	**Finance Skills:** Where and how can we obtain benchmark date? We use index ETFs for portfolio benchmarks and we also need to include distributions from these ETFs to calculate total returns. Scrape benchmark data using Python? Provide James with recommendations.
 
 •	**Sample Report:** [Click Here to view a sample quarterly report that we are trying to replicate using PowerBI](https://markdalefinancialmanagement.com/wp-content/uploads/2023/09/Sample-Quarterly-Report-Template.docx).
 
