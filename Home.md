@@ -10,6 +10,8 @@ This project is designed to assess the skills and capabilities of prospective an
 Please find the description of your week plan during this trial period below:
 https://github.com/MarkdaleMGMT/ReportingDashboard/wiki/Data-Analyst-Trial-Week
 
-For instructions of your challenge task, please click below:
+The instructions of your challenge task can be found below:
 https://github.com/MarkdaleMGMT/ReportingDashboard/wiki/Junior-Data-Analyst-Challenge-Task
+
+
 
