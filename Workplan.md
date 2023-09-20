@@ -29,63 +29,63 @@ minimizing manual data entry and formatting).
 * Transform data to ensure no duplicates, common formatting, etc
 
 **Elements (tables, charts, text)**
+
 Here is a list of the components of our quarterly report, we want to re-create each of these components
 to display using PowerBI. Ideally, we would like to be able to associate each table & chart with text
 description.
 
 1. Mission/Philosophy
-a. STATIC TEXT: This text will be standard from a template
+* STATIC TEXT: This text will be standard from a template
 2. Investment Objectives
-a. STATIC TEXT: This text will be standard from a template
-b. TEXT: List investment objectives
+* STATIC TEXT: This text will be standard from a template
+* INSERT TEXT: List investment objectives
 3. Portfolio Benchmarks
-a. TABLE: Show breakdown of each asset class, benchmark, and benchmark percentage.
+* TABLE: Show breakdown of each asset class, benchmark, and benchmark percentage.
 (Columns: Asset Class, Benchmark, Percentage. Rows: Table headings, each benchmark
 listed)
-b. TEXT: Further elaboration on portfolio benchmarks
+* INSERT TEXT: Further elaboration on portfolio benchmarks
 4. Economic Update
-
-a. TEXT: Further elaboration on latest economic updates
+* INSERT TEXT: Further elaboration on latest economic updates
 5. Portfolio Update
-a. TEXT: Further elaboration on portfolio performance
+* INSERT TEXT: Further elaboration on portfolio performance
 6. Performance Dollar Returns
-a. TABLE: Lists all investments or asset classes by dollar value returns. By quarter and by
+* TABLE: Lists all investments or asset classes by dollar value returns. By quarter and by
 year. (Columns: Investment, Q/Q Return $, Benchmark, Y/Y Return $, Benchmark. Rows:
 Table headings, Investment type)
-b. TEXT: Provide further elaboration on portfolio performance by $
+* INSERT TEXT: Provide further elaboration on portfolio performance by $
 7. Performance Percentage Returns
-a. TABLE: Lists all investments or asset classes by percentage returns. By quarter and by
+* TABLE: Lists all investments or asset classes by percentage returns. By quarter and by
 year. (Columns: Investment, Q/Q Return %, Benchmark, Y/Y Return %, Benchmark.
 Rows: Table headings, Investment type)
-b. TEXT: Provide further elaboration on portfolio performance by %
+* INSERT TEXT: Provide further elaboration on portfolio performance by %
 8. Asset allocation
-a. TABLE: List all asset allocations. (Columns: Asset Class, Value, Allocation. Rows: Table
+* TABLE: List all asset allocations. (Columns: Asset Class, Value, Allocation. Rows: Table
 headings, Asset Class Type)
-b. TEXT: Provide further elaboration on asset allocation table
-c. PIE CHART: (x: asset class type)
-d. TEXT: Provide further elaboration on asset allocation pie chart
-e. BAR GRAPH: (x: date, y: percentage)
-f. TEXT: Provide further elaboration on asset allocation bar graph
+* INSERT TEXT: Provide further elaboration on asset allocation table
+* PIE CHART: (x: asset class type)
+* INSERT TEXT: Provide further elaboration on asset allocation pie chart
+* BAR GRAPH: (x: date, y: percentage)
+* INSERT TEXT: Provide further elaboration on asset allocation bar graph
 9. Performance
-a. STACKED MOUNTAIN CHART: Total portfolio performance. (x: dates, y: values)
-b. TEXT: Provide further elaboration on stacked mountain performance chart
+* STACKED MOUNTAIN CHART: Total portfolio performance. (x: dates, y: values)
+* INSERT TEXT: Provide further elaboration on stacked mountain performance chart
 10. Portfolio vs Benchmark
-a. LINE GRAPH: (x: date, y: values)
-b. TEXT: Provide further elaboration on Portfolio vs. Benchmark line graph
+* LINE GRAPH: (x: date, y: values)
+* INSERT TEXT: Provide further elaboration on Portfolio vs. Benchmark line graph
 11. Commitments:
-a. TABLE: Private equity commitments and their value. (Columns: Name, Currency,
+* TABLE: Private equity commitments and their value. (Columns: Name, Currency,
 Commitment, Funded, Un-funded, Starting date, Term, Rows: Table headings,
 Commitment Types) Include summary total at the bottom.
-b. TEXT: Provide further elaboration on commitment table
+* INSERT TEXT: Provide further elaboration on commitment table
 12. Cash Position:
-a. TABLE: Breakdown of cash allocation. (Columns: Name, CAD $, USD $. Rows: Table
+* TABLE: Breakdown of cash allocation. (Columns: Name, CAD $, USD $. Rows: Table
 headings, Cash type in $. Include summary total at the bottom, combined CAD $, and
 exchange rate)
-b. TEXT: Provide further elaboration on cash position table
+* INSERT TEXT: Provide further elaboration on cash position table
 13. Cashflow:
-a. BAR CHART: Income vs. Expenses (x: date, y: values)
-b. TEXT: Provide further elaboration on cash flow bar chart
+* BAR CHART: Income vs. Expenses (x: date, y: values)
+* INSERT TEXT: Provide further elaboration on cash flow bar chart
 14. Recommendations
-a. TEXT: Provide recommendations on investment strategies
+* INSERT TEXT: Provide recommendations on investment strategies
 15. Contact Information
-a. TEXT: Footer with address, name, & contact information
+* INSERT TEXT: Footer with address, name, & contact information
