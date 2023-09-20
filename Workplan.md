@@ -1,33 +1,38 @@
 Our family office provides clients with periodic consolidated reports of their financial position
 (quarterly). We are improving our reporting process by giving clients better access to a representation of
 their financial data using PowerBI.
-Goals:
+
+**Goals:**
 1. Use PowerBI to create portfolio dashboards for each client (via web link)
 2. Replicate current quarterly report using PowerBI Online (create PDF)
 3. Streamline the report generation process. Increase the accuracy and integrity of data (by
 minimizing manual data entry and formatting).
-Current Data Sources:
 
-● Xero, Quickbooks (csv, pdf, api) - Accounting records, including income statements and balance
-sheets
-● Bank and brokerage statements (csv, pdf)
-● Statements from private equity funds (pdf)
-● Stock price data from Google, Yahoo Finance (csv, pdf, api)
-● Other records. Ex. Real estate benchmarks (csv, pdf)
-● Multiple owners of the data
-Where to Store Data?
-● Excel?
-● Sheets?
-● SQL?
-● Store in Google Drive (Folders)?
-Transform data using Power Query Editor:
-● In Excel or PowerBI (transform data using Power Query Editor)?
-● Download and read PDFs suing Power Query Editor?
-● Transform data to ensure no duplicates, common formatting, etc
-Elements (tables, charts, text)
+**Current Data Sources:**
+
+* Xero, Quickbooks (csv, pdf, api) - Accounting records, including income statements and balance
+* sheets
+* Bank and brokerage statements (csv, pdf)
+* Statements from private equity funds (pdf)
+* Stock price data from Google, Yahoo Finance (csv, pdf, api)
+* Other records. Ex. Real estate benchmarks (csv, pdf)
+* Multiple owners of the data
+
+**Where to Store Data?**
+* Excel?
+* Sheets?
+* SQL?
+* Store in Google Drive (Folders)?
+* Transform data using Power Query Editor:
+* In Excel or PowerBI (transform data using Power Query Editor)?
+* Download and read PDFs suing Power Query Editor?
+* Transform data to ensure no duplicates, common formatting, etc
+
+**Elements (tables, charts, text)**
 Here is a list of the components of our quarterly report, we want to re-create each of these components
 to display using PowerBI. Ideally, we would like to be able to associate each table & chart with text
 description.
+
 1. Mission/Philosophy
 a. STATIC TEXT: This text will be standard from a template
 2. Investment Objectives
