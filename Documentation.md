@@ -1,4 +1,9 @@
-where to get the data
+Where to get the data?
+Data Source: 
+
+
+
+
 how to get the data into powerbi
 where calculations are done
 walk thru specific calculations
