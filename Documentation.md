@@ -1,6 +1,7 @@
 Where to get the data?
 
 Data Source: Challange Task Data.xlsm
+
 Might enter new data by entering data at 'Data Entry' tab or syncing Google Drive from Google Form.
 
 
