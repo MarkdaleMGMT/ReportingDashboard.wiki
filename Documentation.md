@@ -1,13 +1,19 @@
 Where to get the data?
-
 Data Source: 
+
 
 
 How to access the softwares:
 1. Excel
 2. Power BI
 3. Python (jupyternotebook)
-![image](https://github.com/MarkdaleMGMT/ReportingDashboard/assets/100668028/1c0eafb8-7f27-4122-bf41-20bb22e784e5)
+Download Anaconda to access jupyter notebook
+<img width="1220" alt="image" src="https://github.com/MarkdaleMGMT/ReportingDashboard/assets/100668028/bdacbc8a-93ec-455e-bed3-b5d00effcd8f">
+Click 'launch'
+<img width="1255" alt="image" src="https://github.com/MarkdaleMGMT/ReportingDashboard/assets/100668028/a325b74e-b91a-4a0b-bb43-9a1327701403">
+Click 'desktop', make sure the new created/downloaded python file is in the same folder as the excel file
+<img width="1248" alt="image" src="https://github.com/MarkdaleMGMT/ReportingDashboard/assets/100668028/a48cc253-fc40-4d9b-82c0-c70699049ec3">
+
 
 
 how to get the data into powerbi
