@@ -10,6 +10,7 @@ How to access the softwares?
 2. Power BI
 3. Python (jupyternotebook)
 Download Anaconda to access jupyter notebook
+https://www.anaconda.com/download/
 <img width="1220" alt="image" src="https://github.com/MarkdaleMGMT/ReportingDashboard/assets/100668028/bdacbc8a-93ec-455e-bed3-b5d00effcd8f">
 Click 'launch'
 <img width="1255" alt="image" src="https://github.com/MarkdaleMGMT/ReportingDashboard/assets/100668028/a325b74e-b91a-4a0b-bb43-9a1327701403">
