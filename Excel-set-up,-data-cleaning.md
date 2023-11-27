@@ -7,6 +7,7 @@
 
 2. Data Cleaning
 • Select column A, select "Date" to ensure all in the same date format, Column B and C are in "Number" format
+
 ![image](https://github.com/MarkdaleMGMT/ReportingDashboard/assets/100668028/ef19808c-fdda-4466-af61-09dedca0e60f)
 
  
@@ -15,6 +16,7 @@ I already change it to non-table format, if new investment entered, make sure it
 
 • Replace all null with 0
 Home -> Find&Select -> Replace
+
 ![image](https://github.com/MarkdaleMGMT/ReportingDashboard/assets/100668028/b40f4254-2d31-4936-93f9-282a4aa23256)
 
 
