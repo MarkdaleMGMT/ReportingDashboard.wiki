@@ -5,6 +5,7 @@ Primary data comes from Excel files:
 * Data_Benchmark contains the end of month value for each benchmark (ETF) and the associated monthly cashflows (distributions)
 * cash-position contains a summary of the cash balances in various accounts (bank, brokerage, etc)
 
+## Finding the Macros
 The Data_Investment and Data_Benchmark Excel files also contain a number of Macros that assist with data entry (the Data Entry tab) and also perform calculations for each investment (rates of return). Accessing Excel Macros:
 * Open the Data_Investment or Data_Benchmark Excel files
 * From the Developer Tab, choose the Macro button to launch the VBA editor.
