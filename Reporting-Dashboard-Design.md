@@ -13,4 +13,4 @@ The Data_Investment and Data_Benchmark Excel files also contain a number of Macr
 Data is also transformed within PowerBI
 - how?
 
-To add a new investment, follow these instructions
+[To add a new investment, follow these instructions](https://github.com/MarkdaleMGMT/ReportingDashboard/wiki/Adding-a-New-Investment)
