@@ -1,3 +1,7 @@
+The Reporting Dashboard uses at least three excel files to connect data to PowerBI. Before an investment can be added to the Reporting Dashboard, an administrator will need to update various Excel files. The instructions to do this are provided in this post.
+
+- Open the Excel file that contains the data for investments. You should see a file that contains a number of tabs including one tab for data entry, and then a tab for each investment (account).
+
 1. Enable VBA and Macro
 
  - Developer:
