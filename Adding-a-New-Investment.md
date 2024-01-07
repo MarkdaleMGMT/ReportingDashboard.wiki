@@ -11,7 +11,7 @@
 
 ## Advanced Editor
 
-`let
+let
     Source = Excel.Workbook(File.Contents("Excel File Path"), null, true),
     #"Investment 1_Sheet" = Source{[Item="Investment 1",Kind="Sheet"]}[Data],
     #"Promoted Headers" = Table.PromoteHeaders(#"Investment 1_Sheet", [PromoteAllScalars=true]),
@@ -22,4 +22,4 @@
     #"Changed Type1" = Table.TransformColumnTypes(#"Renamed Columns",{{"M/M XIRR", type number}}),
     #"Replaced Value" = Table.ReplaceValue(#"Changed Type1",null,0,Replacer.ReplaceValue,{"Q/Q XIRR", "Y/Y XIRR", "M/M XIRR", "Q/Q Return", "Y/Y Return"})
 in
-    #"Replaced Value"`
+    #"Replaced Value"
