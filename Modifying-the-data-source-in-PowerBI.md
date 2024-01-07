@@ -1,0 +1,5 @@
+- from the Home Tab, Choose "Transform Data" from the Ribbon, then choose "Data Source Settings".
+- A dialogue will appear labelled "Data source settings"
+- there should be three excel files that are listed in the dialogue, we need to change their source to match the appropriate files in the relevant directory.
+- Press ok to close the Data Source Settings Dialogue
+- once the new files are associated, choose to "Apply Changes" from the prompt on PowerBI
