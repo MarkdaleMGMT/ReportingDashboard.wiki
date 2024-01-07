@@ -12,12 +12,12 @@
 ## Advanced Editor
 
 `let
-    Source = Excel.Workbook(File.Contents("G:\My Drive\Markdale\Marketing\Quarterly Report Templates\Reporting Dashboard\James Personal\DATA_INVESTMENT.xlsm"), null, true),
-    #"TD Open CAD_Sheet" = Source{[Item="TD Open CAD",Kind="Sheet"]}[Data],
-    #"Promoted Headers" = Table.PromoteHeaders(#"TD Open CAD_Sheet", [PromoteAllScalars=true]),
+    Source = Excel.Workbook(File.Contents("Excel File Path"), null, true),
+    #"Investment 1_Sheet" = Source{[Item="Investment 1",Kind="Sheet"]}[Data],
+    #"Promoted Headers" = Table.PromoteHeaders(#"Investment 1_Sheet", [PromoteAllScalars=true]),
     #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Date", type date}, {"Value", type number}, {"Cashflow", Int64.Type}, {"Q/Q XIRR", type any}, {"Y/Y XIRR", type any}, {"M/M XIRR", type any}, {"Q/Q Return", type any}, {"Y/Y Return", type any}}),
 #"Removed Blank Rows" = Table.SelectRows(#"Changed Type", each not List.IsEmpty(List.RemoveMatchingItems(Record.FieldValues(_), {"", null}))),
-    AddSourceColumn = Table.AddColumn(#"Removed Blank Rows", "Source", each "TD Open CAD"),
+    AddSourceColumn = Table.AddColumn(#"Removed Blank Rows", "Source", each "Investment 1"),
     #"Renamed Columns" = Table.RenameColumns(AddSourceColumn,{{"Source", "Source"}, {"Value", "CAD Value"}}),
     #"Changed Type1" = Table.TransformColumnTypes(#"Renamed Columns",{{"M/M XIRR", type number}}),
     #"Replaced Value" = Table.ReplaceValue(#"Changed Type1",null,0,Replacer.ReplaceValue,{"Q/Q XIRR", "Y/Y XIRR", "M/M XIRR", "Q/Q Return", "Y/Y Return"})
